@@ -1,1 +1,2 @@
-Welcome to the denuos wiki!
+Pages of Interest:
+- [Screenshots](./Screenshots)
